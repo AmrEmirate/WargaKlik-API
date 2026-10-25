@@ -22,3 +22,6 @@ AGENTS.md
 CLAUDE.md
 *.sqlite
 __tests__/
+
+dist/
+build/
